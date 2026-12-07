@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      try {
+        if (localStorage.getItem('talk-to-data.appearance') === 'light') document.documentElement.dataset.theme = 'light';
+      } catch { /* Use the default appearance if storage is unavailable. */ }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Talk to Data analysis workspace. Upload CSV, Excel, PDF, audio, or images and query your data using natural language." />
+    <meta name="theme-color" content="#1a302e" />
+    <title>Talk to Data | Analysis workspace</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

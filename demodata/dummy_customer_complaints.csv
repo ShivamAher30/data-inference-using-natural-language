@@ -1,0 +1,11 @@
+complaint_id,complaint_date,region,state,city,complaint_type,channel,priority,complaint_description,status,resolution_days,customer_satisfaction_score
+C001,2026-10-01,North,Delhi,New Delhi,Billing Error,Email,High,Charged twice for the same monthly plan.,Resolved,2.0,4.0
+C002,2026-10-02,South,Karnataka,Bengaluru,Service Outage,Phone,Critical,Internet service unavailable since morning.,In Progress,,
+C003,2026-10-03,West,Maharashtra,Mumbai,Late Delivery,Web Form,Medium,Order arrived three days after the promised date.,Resolved,3.0,3.0
+C004,2026-10-04,East,West Bengal,Kolkata,Product Defect,Chat,High,Device overheats after a few minutes of use.,Escalated,,
+C005,2026-10-05,North,Punjab,Ludhiana,Refund Delay,Email,Medium,Refund has not been received after seven working days.,Resolved,5.0,2.0
+C006,2026-10-06,South,Tamil Nadu,Chennai,Account Access,Chat,High,Unable to reset password despite multiple attempts.,In Progress,,
+C007,2026-10-07,West,Gujarat,Ahmedabad,Staff Behaviour,Phone,Low,Customer reported an unhelpful interaction with support staff.,Resolved,1.0,5.0
+C008,2026-10-08,Central,Madhya Pradesh,Indore,Billing Error,Web Form,High,Discount shown at checkout was not applied to invoice.,Resolved,2.0,4.0
+C009,2026-10-09,East,Odisha,Bhubaneswar,Service Outage,Social Media,Critical,Mobile app repeatedly fails to load for multiple users.,Escalated,,
+C010,2026-10-10,North,Haryana,Gurugram,Poor Support,Email,Medium,Issue was closed without a clear explanation or confirmation.,Resolved,4.0,2.0

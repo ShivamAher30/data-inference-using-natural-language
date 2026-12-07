@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Case volume",
+    "prompt": "Which region received the most complaints?",
+    "unit": "Complaints",
+    "field": "count"
+  },
+  {
+    "title": "First reply",
+    "prompt": "Where did customers wait longest for a first reply, on average?",
+    "unit": "Mean hours",
+    "field": "hours"
+  },
+  {
+    "title": "Missed targets",
+    "prompt": "Which region missed its service target on the largest share of complaints?",
+    "unit": "Breached (%)",
+    "field": "rate"
+  }
+]

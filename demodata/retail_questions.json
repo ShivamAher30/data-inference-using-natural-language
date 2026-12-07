@@ -1,0 +1,4 @@
+[
+  {"field": "monthly", "prompt": "How did monthly revenue change for each sales channel?"},
+  {"field": "growth", "prompt": "Which channel gained more revenue from the first month to the last?"}
+]

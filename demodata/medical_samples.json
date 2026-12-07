@@ -1,0 +1,84 @@
+[
+  {
+    "id": "meningioma",
+    "title": "Meningioma MRI",
+    "region": "Brain",
+    "view": "Contrast-enhanced T1 brain MRI",
+    "instruction": "Circle the tumor",
+    "referenceSlice": 10,
+    "credit": "Jun Cheng et al.",
+    "source": "https://doi.org/10.6084/m9.figshare.1512427.v8",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "8acf47f93228bb16ef29187cd32cfc8fbd99bc5fcdc75a47ff7fdfea3205669c"
+  },
+  {
+    "id": "glioma",
+    "title": "Glioma MRI",
+    "region": "Brain",
+    "view": "Contrast-enhanced T1 brain MRI",
+    "instruction": "Circle the tumor",
+    "referenceSlice": 720,
+    "credit": "Jun Cheng et al.",
+    "source": "https://doi.org/10.6084/m9.figshare.1512427.v8",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sha256": "a50121b9fdf3a18dcb4186ab9f3f8f9beb2f6a19fc998263ff0f19109fb0bcbf"
+  },
+  {
+    "id": "brain",
+    "title": "Brain MRI",
+    "region": "Brain",
+    "view": "Sagittal view",
+    "instruction": "Show edges",
+    "credit": "NASA",
+    "source": "https://commons.wikimedia.org/wiki/File:MRI_brain.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sha256": "2ff33af23ab0d999d87580fba5c7a7e35e54b82566a36870ca4408969a79b897"
+  },
+  {
+    "id": "chest",
+    "title": "Chest X-ray",
+    "region": "Chest",
+    "view": "Frontal view",
+    "instruction": "Enhance contrast",
+    "credit": "Ptrump16",
+    "source": "https://commons.wikimedia.org/wiki/File:Chest_x-ray_plain_film_normal.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "0e36ac39fa4e31647fcd95890aaee611983e50c4378c1d42f4e6f0e2a1572597"
+  },
+  {
+    "id": "hand",
+    "title": "Hand X-ray",
+    "region": "Hand",
+    "view": "Dorsoplantar view",
+    "instruction": "Create a mask",
+    "credit": "Mikael Häggström",
+    "source": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_dorsoplantar_projection.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "4c018c2bd473a7421b6602856469cabc35c53d8cc690faa58f7d7896201e28e3"
+  },
+  {
+    "id": "foot",
+    "title": "Foot X-ray",
+    "region": "Foot",
+    "view": "Oblique view",
+    "instruction": "Reduce noise, then show edges",
+    "credit": "Mikael Häggström",
+    "source": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_oblique_projection.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "7656ff8cdb48a741d252efd3d97e1bbf2e2fdf2359d909934497acf1243f100e"
+  },
+  {
+    "id": "phantom",
+    "title": "Resolution phantom",
+    "region": "Calibration",
+    "view": "Synthetic sample",
+    "instruction": "Sharpen",
+    "sha256": "87dfe86a7dd9b1821b49faf2afc26911124e786d16bc34ac24cbfa0d5d9e6c00"
+  }
+]
